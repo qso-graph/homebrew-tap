@@ -15,18 +15,18 @@ class QsoGraphDxcluster < Formula
   on_macos do
     depends_on arch: :arm64
     on_arm do
-      url "https://github.com/qso-graph/qso-graph-dxcluster/releases/download/v0.7.0/qg-dxc-0.7.0-macos-arm64.tar.gz"
-      sha256 "0e45214ecdba1aaa586a03906e37217414e02b86d96bda7646da0a3935158a85"
+      url "https://github.com/qso-graph/qso-graph-dxcluster/releases/download/v0.7.1/qg-dxc-0.7.1-macos-arm64.tar.gz"
+      sha256 "db5586913be17213d4c39a6b0d48e2390f5333e280cc420e8108c788f719c8da"
     end
   end
   on_linux do
     on_intel do
-      url "https://github.com/qso-graph/qso-graph-dxcluster/releases/download/v0.7.0/qg-dxc-0.7.0-linux-x86_64.tar.gz"
-      sha256 "3f035bb35a18377e26cbfea48b696637913471f01e41c5efeed8e622d27f301c"
+      url "https://github.com/qso-graph/qso-graph-dxcluster/releases/download/v0.7.1/qg-dxc-0.7.1-linux-x86_64.tar.gz"
+      sha256 "7a10d3186534cf25d8a7f7107d876722bc89a3eb740aa742caf86d839cad7346"
     end
     on_arm do
-      url "https://github.com/qso-graph/qso-graph-dxcluster/releases/download/v0.7.0/qg-dxc-0.7.0-linux-arm64.tar.gz"
-      sha256 "39d4ad71971eeadfae101213fb0bad45e335c33ea541b9dc4e0d97fc6820062e"
+      url "https://github.com/qso-graph/qso-graph-dxcluster/releases/download/v0.7.1/qg-dxc-0.7.1-linux-arm64.tar.gz"
+      sha256 "8a1cbf7d4041b9abed7621b8f3d2832882a10ed9b97a7956ddf93d1215ce1ab7"
     end
   end
 
