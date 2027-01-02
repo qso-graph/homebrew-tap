@@ -2,8 +2,8 @@
 # QSO Graph Desktop, from its GitHub release: the signed, notarized Apple silicon .dmg.
 # Rewritten whole when a Release is published, so a change made here does not last.
 cask "qso-graph-desktop" do
-  version "0.9.0"
-  sha256 "ff60e9653feb619d813d67e97de6148e4bc745f70d432896c0415089843100c0"
+  version "0.9.1"
+  sha256 "33f5ce0c708ea7b70f5870ea9a4102b7f59d91cb569725fb6d0ea2006d83b16a"
 
   url "https://github.com/qso-graph/qso-graph-desktop/releases/download/v#{version}/qso-graph-desktop-#{version}-mac-arm64.dmg"
   name "QSO Graph Desktop"
