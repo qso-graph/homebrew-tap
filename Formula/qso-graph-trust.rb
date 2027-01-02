@@ -15,18 +15,18 @@ class QsoGraphTrust < Formula
   on_macos do
     depends_on arch: :arm64
     on_arm do
-      url "https://github.com/qso-graph/qso-graph-trust/releases/download/v0.2.3/qg-trust-0.2.3-macos-arm64.tar.gz"
-      sha256 "260afec591341aed3307c6be90d6901fa3e9219406c5909b5ba61bc00bf24f2f"
+      url "https://github.com/qso-graph/qso-graph-trust/releases/download/v0.2.4/qg-trust-0.2.4-macos-arm64.tar.gz"
+      sha256 "3cdd820d7b14a2449f87e364c1f574000f01c3f07cae81b0d038e9c47a374e9a"
     end
   end
   on_linux do
     on_intel do
-      url "https://github.com/qso-graph/qso-graph-trust/releases/download/v0.2.3/qg-trust-0.2.3-linux-x86_64.tar.gz"
-      sha256 "e865a0ecfdf8eef684ac6641a17091b1db951ec932f85c28bd3c554c6a662c3e"
+      url "https://github.com/qso-graph/qso-graph-trust/releases/download/v0.2.4/qg-trust-0.2.4-linux-x86_64.tar.gz"
+      sha256 "b93349d463a7d8f961061041571d034a0d76c19482b4dd864dca229120e2ff52"
     end
     on_arm do
-      url "https://github.com/qso-graph/qso-graph-trust/releases/download/v0.2.3/qg-trust-0.2.3-linux-arm64.tar.gz"
-      sha256 "a13da604951c1314d4c9fc6d748a723ab02ab1f4c1fb4cf36c5f3852ab323c7f"
+      url "https://github.com/qso-graph/qso-graph-trust/releases/download/v0.2.4/qg-trust-0.2.4-linux-arm64.tar.gz"
+      sha256 "c80edf4fff8bf4827744dfe649f1412dd8f96d0b7ff38c9fc245e52e4d6b7d31"
     end
   end
 
